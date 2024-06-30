@@ -41,7 +41,7 @@ A hanging branch made of Bamboo blocks. The leaves are applied randomly when pla
 <p align="center">
 <img src="https://github.com/Eroxen/Catenary-datapack/blob/wiki_assets/showcase/electrical_cable.png?raw=true" alt="Showcase" width="500"/>
 </p>
-A copper-coloured thin cable. Perfect for any industrial-looking builds! Disclaimer: does not actually conduct electricity.
+A thin copper-coloured cable. Perfect for any industrial-looking builds! Disclaimer: does not actually conduct electricity.
 
 # Amethyst Lights
 <p align="center">
