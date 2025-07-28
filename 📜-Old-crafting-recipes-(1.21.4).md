@@ -1,4 +1,23 @@
-This page list all of the catenaries that players can craft in survival mode in Catenary v0.3.
+> [!CAUTION]
+> This page describes an outdated version. For up-to-date documentation, go back to the [[Home]] page.
+
+This page shows the old documentation for the 1.21.4 version of Catenary (0.4)
+
+<p align="center">
+<img src="https://github.com/Eroxen/Catenary-datapack/blob/wiki_assets/gif/place_lanterns.gif?raw=true" alt="Placing a catenary" width="500"/>
+<br>
+<em>Illuminating a cave with hanging lanterns.</em>
+</p>
+
+Placing a catenaty item down for the first time gives you a new item, which is linked to the first position you clicked. If you place the new item down in a different position, a catenary will be created between the two points. You can break a catenary by left-clicking either of the anchor points. If multiple catenaries are connected to the same anchor point, this will break all of them.
+
+<p align="center">
+<img src="https://github.com/Eroxen/Catenary-datapack/blob/wiki_assets/img/in_inventory.png?raw=true" alt="Catenary in inventory" width="400"/>
+<br>
+<em>A catenary item in the inventory.</em>
+</p>
+
+Catenary items have a custom data component, which defines what kind of catenary will be placed. This data can be fully customised by map makers, but there's also a few presets available for survival players. To view a list of all catenaries that can be crafted in survival mode, check out the list of craftable catenaries below.
 
 # Chain
 <p align="center">
